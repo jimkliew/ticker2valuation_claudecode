@@ -1,5 +1,10 @@
-streamlit>=1.36
+streamlit>=1.66
 yfinance>=0.2.40
 pandas>=2.0
 numpy>=1.26
 plotly>=5.20
+# Security floors for transitive dependencies (OSV advisories)
+pillow>=13.0.0
+anyio>=4.14.2
+h11>=0.16.0
+idna>=3.15
